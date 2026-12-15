@@ -1,7 +1,7 @@
 # Multi-Agent 10-K Analyst
 
 A multi-agent system with tool use and shared memory, built to directly answer what
-[RAG_10K_Eval]([RAG_10K_Eval](https://github.com/sayemather/rag-10k-eval)) found: retrieval
+[RAG_10K_Eval](https://github.com/sayemather/rag-10k-eval) found: retrieval
 precision hit 0.90 with reranking, but answer correctness stayed stuck at 0.65.
 That gap meant the model was usually finding the right section and still getting
 the answer wrong. This project is an attempt to design around that, not just
@@ -9,7 +9,7 @@ measure it again.
 
 ## Why This Exists
 
-L1 built the pipeline. L2 measured it and found the ceiling. This is the part
+[The first project](https://github.com/sayemather/rag-10k-assistant) built the pipeline. [The second](https://github.com/sayemather/rag-10k-eval) measured it and found the ceiling. This is the part
 where you stop treating the LLM as one big black box that retrieves, reasons,
 and answers in a single call, and start giving different pieces of the problem
 to different agents that each do one narrow thing well.
